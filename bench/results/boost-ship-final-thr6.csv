@@ -1,0 +1,2 @@
+timestamp,device,prime_max_mhz,prime_hw_mhz,prime_pct,big_max_mhz,little_max_mhz,game_super,skin_c,thermal_status,power,battery_pct,battery_c,fan_mode,fan_manual,our_mode
+2026-11-18T00:27:38.8151728+09:00,NP03J SM8650 REDMAGICOS11.0.6_NP03J_GB,2746,3398,81,3149,2266,1,45.655,0,AC,100,42,null,4,dev.qwen38.edge.dev+300

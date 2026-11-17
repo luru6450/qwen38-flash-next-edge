@@ -1,0 +1,146 @@
+{
+  "tag": "q2-k4-thr6-det",
+  "when": "2026-11-18T00:56:52+0900",
+  "base": "http://127.0.0.1:8765",
+  "model": "Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-00001-of-00002.gguf",
+  "model_path": "/data/local/tmp/bmoe/Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-00001-of-00002.gguf",
+  "config": {
+    "temp": 0.0,
+    "spec": "none",
+    "draft": 1,
+    "mtp-head": "",
+    "ctx-size": 4096,
+    "threads": 6,
+    "dense-weights": "pinned",
+    "cache-ceil-mb": 8192
+  },
+  "elapsed_s": 171.4,
+  "determinism": {
+    "det-haiku": {
+      "identical": true,
+      "sha256": [
+        "225669220d6315a718c667acda63ac536e852806eb59fc87e6de36f3faaf5b14",
+        "225669220d6315a718c667acda63ac536e852806eb59fc87e6de36f3faaf5b14"
+      ],
+      "chars": [
+        82,
+        82
+      ],
+      "content": "Giant weights in hand,\nTwelve billion parameters hum,\nPocket-sized brain wakes up."
+    },
+    "det-colours": {
+      "identical": true,
+      "sha256": [
+        "a11a0245db8b7a632d07bc187c13a0d73bcd3623a30cf55693e8d7315606e848",
+        "a11a0245db8b7a632d07bc187c13a0d73bcd3623a30cf55693e8d7315606e848"
+      ],
+      "chars": [
+        428,
+        428
+      ],
+      "content": "1. **Blue**: Often associated with the sky and the ocean, blue is calming because it is psychologically linked to feelings of serenity, peace, and stability.\n2. **Green**: Reminiscent of nature and forests, green is calming because it promotes a sense of balance, renewal, and relaxation.\n3. **Lavender**: A soft shade of purple, lavender is calming because it is associated with tranquility, mindful"
+    },
+    "det-moe": {
+      "identical": true,
+      "sha256": [
+        "c470bb5d37dadb0686ee0b6cc6534665b2ebdcb83b0197e64e6ff5c38abf29c2",
+        "c470bb5d37dadb0686ee0b6cc6534665b2ebdcb83b0197e64e6ff5c38abf29c2"
+      ],
+      "chars": [
+        442,
+        442
+      ],
+      "content": "<think>\nThe user asks for a two-sentence explanation of the difference between a mixture-of-experts (MoE) model and a dense model. Let me craft a concise, clear comparison.\n\nA dense model processes every input through all of its parameters (all neurons/layers are active for every input). A mixture-of-experts model has multiple \"expert\" sub-networks, and for each input, only a subset of these exper"
+    }
+  },
+  "summary": {
+    "suites": {},
+    "overall": {
+      "n": 0,
+      "correct": 0,
+      "accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "generated_tokens": 0,
+      "prompt_tokens": 0,
+      "wall_s": 0,
+      "decode_tok_s": 0.0
+    }
+  },
+  "items": [
+    {
+      "suite": "determinism",
+      "id": "det-haiku-r1",
+      "correct": null,
+      "pred": "",
+      "answer": "",
+      "note": "",
+      "prompt_tokens": 29,
+      "completion_tokens": 20,
+      "wall_s": 13.89,
+      "content": "Giant weights in hand,\nTwelve billion parameters hum,\nPocket-sized brain wakes up."
+    },
+    {
+      "suite": "determinism",
+      "id": "det-haiku-r2",
+      "correct": null,
+      "pred": "",
+      "answer": "",
+      "note": "",
+      "prompt_tokens": 29,
+      "completion_tokens": 20,
+      "wall_s": 13.8,
+      "content": "Giant weights in hand,\nTwelve billion parameters hum,\nPocket-sized brain wakes up."
+    },
+    {
+      "suite": "determinism",
+      "id": "det-colours-r1",
+      "correct": null,
+      "pred": "",
+      "answer": "",
+      "note": "",
+      "prompt_tokens": 26,
+      "completion_tokens": 93,
+      "wall_s": 37.67,
+      "content": "1. **Blue**: Often associated with the sky and the ocean, blue is calming because it is psychologically linked to feelings of serenity, peace, and stability.\n2. **Green**: Reminiscent of nature and fo"
+    },
+    {
+      "suite": "determinism",
+      "id": "det-colours-r2",
+      "correct": null,
+      "pred": "",
+      "answer": "",
+      "note": "",
+      "prompt_tokens": 26,
+      "completion_tokens": 93,
+      "wall_s": 33.88,
+      "content": "1. **Blue**: Often associated with the sky and the ocean, blue is calming because it is psychologically linked to feelings of serenity, peace, and stability.\n2. **Green**: Reminiscent of nature and fo"
+    },
+    {
+      "suite": "determinism",
+      "id": "det-moe-r1",
+      "correct": null,
+      "pred": "",
+      "answer": "",
+      "note": "",
+      "prompt_tokens": 31,
+      "completion_tokens": 96,
+      "wall_s": 37.51,
+      "content": "<think>\nThe user asks for a two-sentence explanation of the difference between a mixture-of-experts (MoE) model and a dense model. Let me craft a concise, clear comparison.\n\nA dense model processes ev"
+    },
+    {
+      "suite": "determinism",
+      "id": "det-moe-r2",
+      "correct": null,
+      "pred": "",
+      "answer": "",
+      "note": "",
+      "prompt_tokens": 31,
+      "completion_tokens": 96,
+      "wall_s": 34.64,
+      "content": "<think>\nThe user asks for a two-sentence explanation of the difference between a mixture-of-experts (MoE) model and a dense model. Let me craft a concise, clear comparison.\n\nA dense model processes ev"
+    }
+  ]
+}

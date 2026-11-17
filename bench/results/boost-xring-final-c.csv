@@ -1,0 +1,2 @@
+timestamp,device,prime_max_mhz,prime_hw_mhz,prime_pct,big_max_mhz,little_max_mhz,game_super,skin_c,thermal_status,power,battery_pct,battery_c,fan_mode,fan_manual,our_mode
+2026-11-18T03:15:10.7085699+09:00,Xiaomi Pad 7 Ultra 25032RP42C O1 CP2A.260605.016,3043,3043,100,3043,1795,,,0,USB,78,29.1,null,null,

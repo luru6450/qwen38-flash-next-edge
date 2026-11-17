@@ -1,0 +1,146 @@
+{
+  "tag": "sd8g3-q2-mtp-det1",
+  "when": "2026-11-15T19:03:57+0900",
+  "base": "http://127.0.0.1:8765",
+  "model": "Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-00001-of-00002.gguf",
+  "model_path": "/data/local/tmp/bmoe/Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-00001-of-00002.gguf",
+  "config": {
+    "temp": 0.0,
+    "spec": "mtp",
+    "draft": 2,
+    "mtp-head": "/data/local/tmp/bmoe/mtp-Qwen3.8-Flash-Next-Q4_K_M.gguf",
+    "ctx-size": 4096,
+    "threads": 4,
+    "dense-weights": "pinned",
+    "cache-ceil-mb": 7424
+  },
+  "elapsed_s": 264.4,
+  "determinism": {
+    "det-haiku": {
+      "identical": true,
+      "sha256": [
+        "92cc3c9c174158f23bb87fa68e8a625df324d843eb9c0f0d3188fa11ea427de0",
+        "92cc3c9c174158f23bb87fa68e8a625df324d843eb9c0f0d3188fa11ea427de0"
+      ],
+      "chars": [
+        70,
+        70
+      ],
+      "content": "Silicon hums deep\nTwelve billion weights in pocket\nThinking in silence"
+    },
+    "det-colours": {
+      "identical": true,
+      "sha256": [
+        "77ab0d9a048976bba57b647baaff933ddf2ed9a1de8c27ae7028edba28d8bc0b",
+        "77ab0d9a048976bba57b647baaff933ddf2ed9a1de8c27ae7028edba28d8bc0b"
+      ],
+      "chars": [
+        428,
+        428
+      ],
+      "content": "Here are three colors often associated with calmness, along with a brief explanation for each:\n\n1. **Blue**: It is calming because it mimics the natural hues of the sky and ocean, which are universally associated with tranquility and stability.\n2. **Green**: It soothes the mind by connecting us to nature and plants, evoking feelings of balance, renewal, and rest.\n3. **Lavender**: It promotes relax"
+    },
+    "det-moe": {
+      "identical": true,
+      "sha256": [
+        "24a44e50127bfdae94ffd0f9ce2631d4775b9809620612161638151aba5e53d9",
+        "24a44e50127bfdae94ffd0f9ce2631d4775b9809620612161638151aba5e53d9"
+      ],
+      "chars": [
+        389,
+        389
+      ],
+      "content": "A dense model activates all of its neurons for every input, whereas a mixture-of-experts model selectively activates only a subset of specialized sub-networks based on the specific input. This allows mixture-of-experts models to achieve higher computational efficiency and scalability by routing tasks to the most relevant experts rather than processing the entire network for every query."
+    }
+  },
+  "summary": {
+    "suites": {},
+    "overall": {
+      "n": 0,
+      "correct": 0,
+      "accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "generated_tokens": 0,
+      "prompt_tokens": 0,
+      "wall_s": 0,
+      "decode_tok_s": 0.0
+    }
+  },
+  "items": [
+    {
+      "suite": "determinism",
+      "id": "det-haiku-r1",
+      "correct": null,
+      "pred": "",
+      "answer": "",
+      "note": "",
+      "prompt_tokens": 29,
+      "completion_tokens": 16,
+      "wall_s": 23.61,
+      "content": "Silicon hums deep\nTwelve billion weights in pocket\nThinking in silence"
+    },
+    {
+      "suite": "determinism",
+      "id": "det-haiku-r2",
+      "correct": null,
+      "pred": "",
+      "answer": "",
+      "note": "",
+      "prompt_tokens": 29,
+      "completion_tokens": 16,
+      "wall_s": 22.31,
+      "content": "Silicon hums deep\nTwelve billion weights in pocket\nThinking in silence"
+    },
+    {
+      "suite": "determinism",
+      "id": "det-colours-r1",
+      "correct": null,
+      "pred": "",
+      "answer": "",
+      "note": "",
+      "prompt_tokens": 26,
+      "completion_tokens": 96,
+      "wall_s": 61.7,
+      "content": "Here are three colors often associated with calmness, along with a brief explanation for each:\n\n1. **Blue**: It is calming because it mimics the natural hues of the sky and ocean, which are universall"
+    },
+    {
+      "suite": "determinism",
+      "id": "det-colours-r2",
+      "correct": null,
+      "pred": "",
+      "answer": "",
+      "note": "",
+      "prompt_tokens": 26,
+      "completion_tokens": 96,
+      "wall_s": 61.67,
+      "content": "Here are three colors often associated with calmness, along with a brief explanation for each:\n\n1. **Blue**: It is calming because it mimics the natural hues of the sky and ocean, which are universall"
+    },
+    {
+      "suite": "determinism",
+      "id": "det-moe-r1",
+      "correct": null,
+      "pred": "",
+      "answer": "",
+      "note": "",
+      "prompt_tokens": 31,
+      "completion_tokens": 67,
+      "wall_s": 48.79,
+      "content": "A dense model activates all of its neurons for every input, whereas a mixture-of-experts model selectively activates only a subset of specialized sub-networks based on the specific input. This allows "
+    },
+    {
+      "suite": "determinism",
+      "id": "det-moe-r2",
+      "correct": null,
+      "pred": "",
+      "answer": "",
+      "note": "",
+      "prompt_tokens": 31,
+      "completion_tokens": 67,
+      "wall_s": 46.36,
+      "content": "A dense model activates all of its neurons for every input, whereas a mixture-of-experts model selectively activates only a subset of specialized sub-networks based on the specific input. This allows "
+    }
+  ]
+}

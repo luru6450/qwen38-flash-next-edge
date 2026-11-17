@@ -1,0 +1,42 @@
+{
+  "api": "https://datasets-server.huggingface.co/rows",
+  "generated_at": "2026-11-14T11:31:06Z",
+  "note": "Fixed slices; changing an offset invalidates cross-run comparison.",
+  "sets": {
+    "arc": {
+      "file": "arc.jsonl",
+      "items": 25,
+      "sha256": "7e0363fd48998d994edbfe9f1e637c77033625b2eec09b0e936594fe1bf9d068"
+    },
+    "gsm8k": {
+      "file": "gsm8k.jsonl",
+      "items": 10,
+      "sha256": "29894563e044ca2394099bab1e1dd5b932ee293832f48389c207c029f4d0023e"
+    },
+    "gsm8k-hard": {
+      "file": "gsm8k-hard.jsonl",
+      "items": 5,
+      "sha256": "c15b101ccc6f6cfe7359d666ebfac3dc3abbcb5a6ef4679abc2f9db023bc3ee1"
+    },
+    "hs": {
+      "file": "hs.jsonl",
+      "items": 25,
+      "sha256": "c41bb348e69a348ba24eadf012d30269043afea52ff0115a5f12739204d212c9"
+    },
+    "instr": {
+      "file": "instr.jsonl",
+      "items": 10,
+      "sha256": "3993bb29b15c38c76a6c82654559d9628912fd24b9979844f0d9e60ffb0ad6d5"
+    },
+    "mmlu": {
+      "file": "mmlu.jsonl",
+      "items": 50,
+      "sha256": "a0861a09b6630b746bb3f4df41bfa96eaabfe95a2a080be6edeac07ae6606444"
+    },
+    "wg": {
+      "file": "wg.jsonl",
+      "items": 25,
+      "sha256": "5218b9b5c80893c4202bdd9aa9bf7a0cbcd991303f2b5165e4cf4890f6ba811e"
+    }
+  }
+}
